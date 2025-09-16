@@ -1,0 +1,37 @@
+# Magento Docker Logs
+logs/
+
+# Magento files
+src/
+
+# Environment files
+.env.local
+.env.production
+
+# Docker volumes
+mysql_data/
+elasticsearch_data/
+rabbitmq_data/
+
+# IDE files
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Composer
+vendor/
+composer.lock
+
+# Node modules
+node_modules/
+
+# Temporary files
+*.tmp
+*.log
+
+# Backup files
+*.bak
+*.backup
